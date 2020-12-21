@@ -9,7 +9,7 @@
 
 <li>Raspberry Pi 4 B Geliştirici Kiti</li>
 <br></br>
-<img src="https://market.samm.com/raspberry-pi-4-4gb-raspberry-pi-modelleri-raspberry-pi-1755-69-B.png" width="400" height="400">
+<img src="https://www.direnc.net/raspberry-pi-4-model-b-4gb-raspberry-pi-ana-kartlar-raspberry-pi-39317-14-B.jpg" width="400" height="400">
 <br></br>
 
 <li>Raspberry Pi 4 B Geliştirici Kiti Adaptörü</li>
