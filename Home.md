@@ -197,7 +197,7 @@ python track2.py
 <p><b>Adım 5 : </b>Açılan görüntü üzerinde takip yapılacak nesneyi mouse yardımıyla kutu içerisine alınız ve "space" tuşuna basınız. Takip başlamıştır.</p>
 
 
-<h3><b>5. NESNE TAKİP ALGORİTMALARININ KARŞILAŞTIRILMASI</b></h3>
+<h3><b>4. NESNE TAKİP ALGORİTMALARININ KARŞILAŞTIRILMASI</b></h3>
 
 <p>Bu bölümde farklı Nesne Takip Algoritmalarını inceleyip, artıları ve eksiklerini belirteceğiz.</p>
 <p><b>BOOSTING TAKİP ALGORİTMASI : </b>Bu takip algoritması, HAAR kademeli yüz dedektörünün dahili olarak kullandığı AdaBoost'un çevrimiçi bir sürümüne dayanmaktadır. Bu sınıflandırıcı, nesnenin olumlu ve olumsuz örnekleriyle çalışma zamanında eğitilmelidir. Kullanıcı (veya başka bir nesne algılama algoritması tarafından) tarafından sağlanan ilk sınırlayıcı kutu, nesne için olumlu bir örnek olarak alınır ve sınırlayıcı kutunun dışındaki birçok görüntü yaması arka plan olarak kabul edilir. Yeni bir çerçeve verildiğinde, sınıflandırıcı, önceki konumun mahallesindeki her pikselde çalıştırılır ve sınıflandırıcının puanı kaydedilir. Nesnenin yeni konumu, puanın maksimum olduğu yerdir. Şimdi sınıflandırıcı için bir pozitif örneğimiz daha var. Daha fazla çerçeve geldikçe, sınıflandırıcı bu ek verilerle güncellenir[1].</p>
@@ -265,7 +265,7 @@ Yapılan testlerde, bu izleyicinin hareket öngörülebilir ve küçük olduğun
 
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/1csrt.png"></img>
 
-<h3><b>6. KAYNAKÇA</b></h3>
+<h3><b>5. KAYNAKÇA</b></h3>
 <p>[1] https://www.learnopencv.com/object-tracking-using-opencv-cpp-python/</p>
 
 
