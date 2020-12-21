@@ -1,6 +1,6 @@
 <h1><b>RASPBERRY Pİ MODEL 4 B İLE NESNE TAKİP ALGORİTMALARININ KARŞILAŞTIRILMASI</b></h1>
 
-<p>Bu raporda NVIDIA Jetson Nano Geliştirici Kitinde CUDA desteğiyle OpenCV kurulumu, nesne takip algoritmalarının çalıştırılması ve karşılaştırılması yapılacaktır.</p>
+<p>Bu raporda Raspberry Pi Model 4 B Geliştirici Kitinde nesne takip algoritmalarının çalıştırılması ve karşılaştırılması yapılacaktır.</p>
 
 <img src="https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/opencv-object-tracking/opencv_object_tracking.gif">
 <br></br>
